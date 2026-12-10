@@ -4,6 +4,8 @@
 ![Rank](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/gateof21th/kairn-sauvage-diy/rank.svg)
 ![Reward](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/gateof21th/kairn-sauvage-diy/reward.svg)
 
+An entry for the [Sauvage at Home: One DIY Recipe](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82) bounty on [make.fun](https://make.fun).
+
 Competition: https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82
 Platform: https://make.fun
 
@@ -21,7 +23,9 @@ It is not the branded commercial product and not its formula.
 - Every material has a measurable millilitre proportion summing to a 10ml
   concentrate, so a home blender can repeat or scale it.
 - Order is explicit: build and rest the concentrate first, then dilute to a
-  stated final concentration (50ml at 20%), macerate, chill, and filter.
+  stated final concentration (50ml at 20%), macerate 14–21 days in a dark,
+  cool place (shaking gently each day during the first week so the oils
+  marry evenly), then chill for 24 hours and coffee-filter before bottling.
 - Bergamot FCF (bergapten-free) is specified to reduce phototoxicity risk
   versus untreated expressed bergamot, and pipettes/gloves keep the small
   0.4-0.6ml spice doses measurable and off skin.
